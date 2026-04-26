@@ -1,0 +1,225 @@
+```html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Student Chat Dashboard</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      body {
+        display: flex;
+        height: 100vh;
+        background: #f4f6f9;
+      }
+
+      /* Sidebar */
+      .sidebar {
+        width: 250px;
+        background: #1e293b;
+        color: white;
+        padding: 20px;
+      }
+
+      .sidebar h2 {
+        margin-bottom: 30px;
+        text-align: center;
+      }
+
+      .menu a {
+        display: block;
+        padding: 12px;
+        color: #cbd5e1;
+        text-decoration: none;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        transition: 0.3s;
+      }
+
+      .menu a:hover {
+        background: #334155;
+        color: white;
+      }
+
+      /* Main Content */
+      .main {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* Topbar */
+      .topbar {
+        background: white;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #ddd;
+      }
+
+      .search input {
+        padding: 8px;
+        width: 250px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+      }
+
+      /* Chat Area */
+      .chat-container {
+        display: flex;
+        flex: 1;
+      }
+
+      /* Contacts */
+      .contacts {
+        width: 300px;
+        background: #ffffff;
+        border-right: 1px solid #ddd;
+        overflow-y: auto;
+      }
+
+      .contact {
+        padding: 15px;
+        border-bottom: 1px solid #eee;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .contact:hover {
+        background: #f1f5f9;
+      }
+
+      /* Chat Box */
+      .chat-box {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .messages {
+        flex: 1;
+        padding: 20px;
+        overflow-y: auto;
+      }
+
+      .message {
+        margin-bottom: 15px;
+      }
+
+      .message.sent {
+        text-align: right;
+      }
+
+      .message p {
+        display: inline-block;
+        padding: 10px 15px;
+        border-radius: 12px;
+        max-width: 60%;
+      }
+
+      .received p {
+        background: #e2e8f0;
+      }
+
+      .sent p {
+        background: #3b82f6;
+        color: white;
+      }
+
+      /* Input Area */
+      .input-area {
+        padding: 15px;
+        display: flex;
+        border-top: 1px solid #ddd;
+        background: white;
+      }
+
+      .input-area input {
+        flex: 1;
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+      }
+
+      .input-area button {
+        margin-left: 10px;
+        padding: 10px 20px;
+        border: none;
+        background: #3b82f6;
+        color: white;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+
+      .input-area button:hover {
+        background: #2563eb;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>🎓 StudentChat</h2>
+      <div class="menu">
+        <a href="#">Dashboard</a>
+        <a href="#">Messages</a>
+        <a href="#">Groups</a>
+        <a href="#">Settings</a>
+      </div>
+    </div>
+
+    <!-- Main -->
+    <div class="main">
+      <!-- Topbar -->
+      <div class="topbar">
+        <div class="search">
+          <input type="text" placeholder="Search students..." />
+        </div>
+        <div class="user">👤 Moise</div>
+      </div>
+
+      <!-- Chat Section -->
+      <div class="chat-container">
+        <!-- Contacts -->
+        <div class="contacts">
+          <div class="contact">Alice - Online</div>
+          <div class="contact">Bob - Offline</div>
+          <div class="contact">Jean - Online</div>
+          <div class="contact">Grace - Online</div>
+        </div>
+
+        <!-- Chat Box -->
+        <div class="chat-box">
+          <div class="messages">
+            <div class="message received">
+              <p>Hello bro 👋</p>
+            </div>
+
+            <div class="message sent">
+              <p>Hey! How are you?</p>
+            </div>
+
+            <div class="message received">
+              <p>Let's finish the project 🔥</p>
+            </div>
+          </div>
+
+          <!-- Input -->
+          <div class="input-area">
+            <input type="text" placeholder="Type a message..." />
+            <button>Send</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+```
